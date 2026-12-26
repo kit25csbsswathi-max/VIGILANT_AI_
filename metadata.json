@@ -1,0 +1,6 @@
+{
+  "name": "VigilantAI",
+  "description": "AI-powered elderly monitoring and real-time fall detection educational prototype using MediaPipe Pose Landmarker, OpenCV.js motion analysis, and Gemini metadata incident summaries.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
